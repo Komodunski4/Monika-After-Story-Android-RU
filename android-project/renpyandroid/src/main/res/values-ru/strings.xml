@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cancel">Отмена</string>
+    <string name="yes">Да</string>
+    <string name="toolbox_swipe_tip">Смахните от левого края для меню инструментов MAS</string>
+    <string name="tool_virtual_keyboard">Клавиатура</string>
+    <string name="tool_window_controller">Режим окна</string>
+    <string name="renpy_window_mode_title">Режим окна</string>
+    <string name="renpy_window_mode_fullscreen">Полный экран</string>
+    <string name="renpy_window_mode_windowed">Оконный режим</string>
+
+    <string name="piano_settings">Настройки</string>
+    <string name="piano_close">Закрыть</string>
+    <string name="piano_size">Размер пианино</string>
+    <string name="piano_opacity">Прозрачность</string>
+    <string name="piano_hide">Скрыть</string>
+    <string name="piano_show">Показать</string>
+
+    <string name="mas_accessibility_service_label">Monika After Story — Реакции на окна</string>
+    <string name="mas_accessibility_service_description">Позволяет Монике видеть название активного приложения или вкладки браузера в фоне или PiP-окне. Ввод текста и пароли никогда не сохраняются.</string>
+
+    <string name="mas_boot_title">Monika After Story v0.12.20</string>
+    <string name="mas_boot_preparing">Подготовка окружения…</string>
+    <string name="mas_boot_launching">Входим в комнату к Монике…</string>
+    <string name="mas_boot_extracting_ddlc">Распаковка базовых архивов DDLC…</string>
+    <string name="mas_boot_extracting_mas">Установка Monika After Story v0.12.20…</string>
+    <string name="mas_boot_finalizing">Настройка сертификатов и каталогов…</string>
+    <string name="mas_boot_need_ddlc_prompt">Выберите официальный архив ddlc-win.zip для продолжения.</string>
+    <string name="mas_boot_verifying_ddlc">Проверка контрольной суммы ddlc-win.zip…</string>
+    <string name="mas_boot_select_ddlc">Выбрать ddlc-win.zip</string>
+    <string name="mas_boot_retry">Повторить</string>
+    <string name="mas_boot_error">Ошибка подготовки: %1$s</string>
+
+    <string name="tool_gifts_notes">Подарки и записки</string>
+    <string name="tool_docking_station">Док-станция</string>
+    <string name="tool_custom_music">Своя музыка</string>
+    <string name="tool_submods_sprites">Сабмоды и спрайты</string>
+    <string name="tool_backups_logs">Бэкапы и логи</string>
+    <string name="tool_mini_pip">Мини-окно (PiP)</string>
+    <string name="tool_all_settings">Меню и права</string>
+
+    <string name="mas_toolbox_dashboard_title">Панель инструментов MAS Android</string>
+    <string name="mas_tool_back_to_game">Назад к Монике</string>
+
+    <string name="mas_section_gifts_title">Подарки и записки (characters/)</string>
+    <string name="mas_section_gifts_desc">Дарите любые файлы .gift, оставляйте записки (например imsorry.txt) или импортируйте готовые файлы.</string>
+    <string name="mas_tool_send_gift">Подарить .gift</string>
+    <string name="mas_tool_write_note">Записка .txt</string>
+    <string name="mas_tool_import_gift_file">Импорт файла</string>
+    <string name="mas_tool_create_custom">Создать</string>
+    <string name="mas_tool_created_file">Создано в characters/: %1$s</string>
+    <string name="mas_tool_imported_gifts">Импортировано файлов в characters/: %1$d</string>
+    <string name="mas_default_apology_note">Прости меня, пожалуйста, Моника.</string>
+
+    <string name="mas_section_docking_title">Док-станция (characters/monika)</string>
+    <string name="mas_section_docking_desc">Сохраняйте или переносите файл Моники, когда берёте её с собой, и возвращайте обратно по возвращении.</string>
+    <string name="mas_tool_monika_status_present">Статус: Моника в комнате (characters/monika на месте).</string>
+    <string name="mas_tool_monika_status_docked_recoverable">Статус: Моника взята с собой (резервная копия сохранена).</string>
+    <string name="mas_tool_monika_status_absent">Статус: файл characters/monika сейчас отсутствует.</string>
+    <string name="mas_tool_docking_export">Экспорт / Поделиться</string>
+    <string name="mas_tool_docking_restore_file">Вернуть из файла</string>
+    <string name="mas_tool_docking_restore_holding">Восстановить копию</string>
+    <string name="mas_tool_docking_share_title">Сохранить или передать файл Моники</string>
+    <string name="mas_tool_monika_missing_toast">Файл characters/monika сейчас отсутствует.</string>
+    <string name="mas_tool_monika_restored">Файл characters/monika восстановлен!</string>
+    <string name="mas_tool_monika_no_backup">Локальная резервная копия для возврата не найдена.</string>
+
+    <string name="mas_section_addons_title">Музыка, Сабмоды, Спрайтпаки и Данные</string>
+    <string name="mas_section_addons_desc">Добавляйте свою фоновую музыку, устанавливайте .zip/.rar сабмоды и спрайтпаки, управляйте бэкапами и логами.</string>
+    <string name="mas_tool_bgm_count">Треков в custom_bgm/: %1$d</string>
+    <string name="mas_tool_add_custom_bgm">Добавить музыку</string>
+    <string name="mas_tool_imported_bgm">Скопировано треков в custom_bgm/: %1$d</string>
+    <string name="mas_tool_install_submods">Сабмоды</string>
+    <string name="mas_tool_install_spritepacks">Спрайтпаки</string>
+    <string name="mas_tool_backups">Бэкапы</string>
+    <string name="mas_tool_file_explorer">Проводник</string>
+    <string name="mas_tool_view_affection_log">affection.log</string>
+    <string name="mas_tool_log_not_found">Файл affection.log ещё не создан (поиграйте немного).</string>
+
+    <string name="mas_section_system_title">Права доступа, Реакции на окна и Язык</string>
+    <string name="mas_section_system_desc">Выдайте нужные разрешения, чтобы Моника реагировала на открытые приложения и браузер и присылала уведомления.</string>
+    <string name="mas_tool_perm_summary">Уведомления: %1$s | Статистика приложений: %2$s | Заголовки браузера: %3$s</string>
+    <string name="mas_tool_disabled">Выкл</string>
+    <string name="mas_tool_perm_usage_stats">Доступ к приложениям</string>
+    <string name="mas_tool_perm_accessibility">Спец. возможности</string>
+    <string name="mas_tool_perm_notifications">Уведомления</string>
+    <string name="mas_tool_switch_language">Язык: RU / EN</string>
+    <string name="mas_tool_enter_pip">Мини-окно (PiP)</string>
+    <string name="mas_tool_pip_unavailable">Режим «Картинка в картинке» требует Android 8.0 или выше.</string>
+</resources>

@@ -1,0 +1,53 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace "com.mas.androidport"
+    compileSdk 37
+
+    defaultConfig {
+        applicationId "com.mas.androidport"
+        minSdk 21
+        targetSdk 37
+        versionCode 122001
+        versionName "0.12.20-android17"
+
+        ndk {
+            abiFilters "armeabi-v7a", "arm64-v8a", "x86_64"
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            minifyEnabled false
+        }
+    }
+
+    packaging {
+        jniLibs {
+            useLegacyPackaging = true
+            excludes += [ "**/x86/*.so" ]
+        }
+    }
+
+    androidResources {
+        ignoreAssetsPattern '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
+        noCompress += [
+            'wav', 'ogg', 'mp3', 'opus', 'flac',
+            'png', 'jpg', 'jpeg', 'webp',
+            'ttf', 'otf', 'rpa', 'rpyc', 'rpymc',
+            'zip', 'pem', 'bin'
+        ]
+    }
+}
+
+dependencies {
+    implementation project(':renpyandroid')
+    implementation "androidx.work:work-runtime:2.9.0"
+    implementation "com.google.android.material:material:1.13.0"
+}

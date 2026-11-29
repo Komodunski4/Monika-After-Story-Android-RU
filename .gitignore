@@ -1,0 +1,16 @@
+.gradle/
+build/
+.cxx/
+*.apk
+*.aab
+local.properties
+app/src/main/assets/ddlc_rpas.zip
+app/src/main/assets/mas_bundle.zip
+staged_mas/saves/
+staged_mas/log/
+__pycache__/
+*.pyc
+*.pyo
+*.rpyc
+*.rpymc
+.DS_Store
